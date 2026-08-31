@@ -1,0 +1,15 @@
+kind,makes,modifications_total,modifications_linked,applicability_records
+Passenger car (PC),551,70858,70434,428741992
+Light commercial (LCV),221,15099,15028,86877010
+Motorcycle,238,12385,10810,2920711
+Electric passenger (E-PC),275,2142,1985,1867964
+Electric LCV,114,689,632,723065
+Electric motorcycle,145,846,358,6757
+Commercial vehicle (CV),122,55668,52068,134560091
+Bus,91,6038,5842,4586846
+Tractor,74,2964,2938,740740
+Electric CV,30,467,367,53922
+Electric bus,29,170,165,6181
+Engine,621,—,37424,14720434
+Axle,43,—,7095,1720960
+CV manufacturer ID,65,—,65782,1441773
