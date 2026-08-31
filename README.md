@@ -84,7 +84,7 @@ at all", which is a different question from "is it covered".
 The applicability data itself is a commercial product by FAPI: a list of vehicles per part number,
 with fitment conditions, delivered as a marketplace-ready export, Excel, or SQL.
 
-- Coverage write-up: **https://iisis.ru/en/applicability-coverage/**
+- Coverage write-up: **https://iisis.ru/en/parts-fitment-database/**
 - Product page with pricing, in Russian: **https://fapi.iisis.ru/baza-primenimosti-avtozapchastej**
 - Contact: `fapi@iisis.ru`
 
